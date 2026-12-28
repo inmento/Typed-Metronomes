@@ -1,3 +1,8 @@
+## 2026-12-28 — Gen1Recomp 0.4.21 compatibility refresh
+- Raised the manifest engine requirement to `>=0.4.21` while preserving any existing upper bound.
+- Audited the Gen1Recomp v0.3.57–v0.4.21 API changes. This API 2 mod keeps its existing hooks and registries; no Lua migration was required because API 1/2 contracts remain supported.
+- Gameplay behavior, save formats, assets, and progression rules are unchanged.
+
 ## 2026-10-04 — Gen1Recomp 0.3.51 compatibility refresh
 
 ## 2026-10-06 — Gen1Recomp 0.3.57 compatibility refresh
